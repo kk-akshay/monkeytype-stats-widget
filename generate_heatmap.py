@@ -15,7 +15,7 @@ def get_data():
     headers = {}
     if API_KEY:
         # Note: Monkeytype usually expects "ApeKey" in the header value
-        headers["Authorization"] = f"ApeKey {API_KEY}"
+        headers["Authorization"] = f"ApeKey {API_}"
     else:
         print("Warning: No API Key provided. Fetching public data only.")
     
